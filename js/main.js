@@ -8,7 +8,7 @@ let activeSizeFilters = new Set();  // set of numbered keys for Legend
 
 const DEFAULT_VIEW = {
   center: [38.9, -77.03],
-  zoom: 11,
+  zoom: 11.5,
   minZoom: 8
 };
 
@@ -286,7 +286,7 @@ function createSequenceControls() {
       container.innerHTML = `
         <div id="legend" class="is-hidden">
           <h4>Crash Sizes by Color</h4>
-          <h5>(Click color to deselect)<h5>
+          <h5>(Click color to deselect)</h5>
           <div class="legend-grid">
             <button class="legend-btn" data-size="1"><span class="swatch swatch--white"></span>0–1 Vehicles</button>
             <button class="legend-btn" data-size="8"><span class="swatch swatch--yellow"></span>8 Vehicles</button>
